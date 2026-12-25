@@ -1,0 +1,15 @@
+{
+  "log_type": "csv",
+  "dimensions": {
+    "timestamp": ["timestamp", "time", "date"],
+    "body": ["message", "content", "log", "query", "sql", "statement"],
+    "attributes": [],
+    "span_id": []
+  },
+  "reader_args": {
+    "sep": ",",
+    "header": 0,
+    "on_bad_lines": "skip"
+  },
+  "notes": "SQL/Database export format. Detects timestamp columns by name. 'message', 'content', 'query', 'sql', or 'statement' columns treated as body."
+}

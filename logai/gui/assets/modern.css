@@ -1,0 +1,140 @@
+/* Modern dark theme accent styling for LogAI */
+:root {
+  --bg: #0d1117;
+  --panel: #111827;
+  --panel-2: #1f2937;
+  --primary: #22d3ee;
+  --secondary: #6366f1;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.logai-nav {
+  background: linear-gradient(90deg, #0b0f19, #0d1117);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 24px;
+}
+
+.logai-nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 16px;
+}
+
+.logai-nav a:hover {
+  color: var(--primary);
+}
+
+.logai-nav .navbar-nav .nav-link.active {
+  color: var(--primary) !important;
+}
+
+.logai-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  padding: 18px;
+}
+
+.logai-hero {
+  background: radial-gradient(120% 120% at 30% 20%, rgba(34, 211, 238, 0.07), rgba(99, 102, 241, 0.04)), linear-gradient(180deg, #0b0f19, #0d1117);
+  color: var(--text);
+  padding: 48px 0;
+}
+
+.logai-hero h1 {
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.logai-section {
+  padding: 32px 0;
+}
+
+.logai-section h2 {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.logai-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.12);
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+}
+
+.logai-kpi {
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.logai-muted {
+  color: var(--muted);
+}
+
+.logai-tab-container {
+  background: var(--panel);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 12px;
+}
+
+.logai-button {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--primary);
+  color: #0b0f19;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logai-button.secondary {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.logai-button:hover {
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.45);
+  transform: translateY(-1px);
+}
+
+.logai-badge-error {
+  color: #f87171;
+}
+
+.logai-badge-warn {
+  color: #facc15;
+}
+
+.logai-badge-info {
+  color: var(--text);
+}
+
+.logai-badge-success {
+  color: #34d399;
+}
+
+.logai-footer {
+  border-top: 1px solid var(--border);
+  padding: 18px 0;
+  color: var(--muted);
+}

@@ -1,0 +1,15 @@
+{
+  "log_type": "log",
+  "dimensions": {
+    "timestamp": ["Date", "Time"],
+    "body": ["Content"],
+    "attributes": ["Level", "Thread", "Class"],
+    "span_id": []
+  },
+  "infer_datetime": true,
+  "datetime_format": "%Y-%m-%d %H:%M:%S,%f",
+  "reader_args": {
+    "log_format": "<Level> [<Thread>] <Date> <Time> <Class> - <Content>"
+  },
+  "notes": "Cassandra system.log: LEVEL [THREAD] DATE TIME CLASSFILE:LINE - MESSAGE. Date and Time combined for timestamp parsing."
+}

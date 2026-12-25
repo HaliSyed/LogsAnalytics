@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="LogsAnalytics: AI log, telemetry and security analytics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#16324f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#3fb950" fill-opacity="0.35">
+    <text x="760" y="40">4625 Failed logon user=alice src=203.0.113.7</text>
+    <text x="760" y="62">sshd[812]: Failed password for root</text>
+    <text x="760" y="84">codec8e imei=*** io=24 sat=11 speed=62</text>
+    <text x="760" y="106">7045 Service installed updsvc</text>
+    <text x="760" y="128">kernel: Out of memory: Killed process</text>
+    <text x="760" y="150">4104 ScriptBlock IEX DownloadString</text>
+    <text x="760" y="172">drain template: Receiving block &lt;*&gt; src &lt;*&gt;</text>
+    <text x="760" y="194">1102 The audit log was cleared</text>
+    <text x="760" y="216">anomaly score=0.97 cluster=14</text>
+  </g>
+  <polyline points="60,205 120,195 180,200 240,170 300,185 360,120 420,175 480,160 540,190 600,150 660,165"
+            fill="none" stroke="#58a6ff" stroke-width="3" stroke-opacity="0.85"/>
+  <circle cx="360" cy="120" r="7" fill="#f85149"/>
+  <text x="60" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff">LogsAnalytics</text>
+  <text x="62" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#c9d1d9">AI log, telemetry and security analytics</text>
+  <text x="62" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Linux · macOS · Windows events · Teltonika / Ruptela AVL · databases</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "log_type": "log",
+  "dimensions": {
+    "timestamp": [],
+    "body": ["Content"],
+    "attributes": [],
+    "span_id": []
+  },
+  "infer_datetime": true,
+  "datetime_format": "",
+  "reader_args": {
+    "log_format": "<Content>"
+  },
+  "notes": "Placeholder Ruptela config for unstructured telemetry payloads. For binary/hex packets, decode first or use Telemetry Parser."
+}

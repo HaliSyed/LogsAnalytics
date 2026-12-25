@@ -1,0 +1,15 @@
+{
+  "log_type": "csv",
+  "dimensions": {
+    "timestamp": [],
+    "body": ["message", "content", "log", "text"],
+    "attributes": [],
+    "span_id": []
+  },
+  "reader_args": {
+    "sep": "\t",
+    "header": 0,
+    "on_bad_lines": "skip"
+  },
+  "notes": "Tab-separated values log format. Columns are auto-detected. All columns treated as attributes."
+}

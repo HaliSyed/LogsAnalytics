@@ -1,0 +1,15 @@
+{
+  "log_type": "log",
+  "dimensions": {
+    "timestamp": [],
+    "body": ["Content"],
+    "attributes": [],
+    "span_id": []
+  },
+  "infer_datetime": true,
+  "datetime_format": "",
+  "reader_args": {
+    "log_format": "<Content>"
+  },
+  "notes": "Placeholder Teltonika config for unstructured telemetry payloads. If your Teltonika data is binary/hex, use the Telemetry Parser tab or preprocess to JSON before loading."
+}

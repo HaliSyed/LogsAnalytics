@@ -1,0 +1,29 @@
+include README.md
+include DEPLOYMENT_README.md
+include LICENSE.txt
+include .env.example
+include requirements.txt
+include requirements-dev.txt
+include setup.py
+include setup.cfg
+
+recursive-include logai *.yaml *.json *.txt *.md
+
+recursive-include logai/logai/dataloader/openset_configs *.json
+recursive-include gui/assets *
+recursive-include gui/pages *.css *.js *.html
+recursive-include docs *.md *.rst
+
+recursive-exclude logai/results *
+recursive-exclude logai/data/ *
+recursive-exclude logai/logs *
+recursive-exclude logai/__pycache__ *
+
+global-exclude __pycache__
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.egg-info
+global-exclude .git
+global-exclude .gitignore
+global-exclude .env
+global-exclude .DS_Store

@@ -1,0 +1,79 @@
+/*
+ * Dark theme overrides for modals
+ * Ensures popups/modals have dark backgrounds with light text
+ */
+
+/* Modal content - dark background with light border */
+.modal-content {
+    background-color: #1f2937 !important;
+    border-color: rgba(99, 102, 241, 0.3) !important;
+    color: #e5e7eb !important;
+}
+
+/* Modal header styling */
+.modal-header {
+    background-color: #111827 !important;
+    border-color: rgba(99, 102, 241, 0.2) !important;
+    color: #e5e7eb !important;
+}
+
+/* Modal title text color */
+.modal-title {
+    color: #e5e7eb !important;
+}
+
+/* Modal body text color */
+.modal-body {
+    color: #e5e7eb !important;
+}
+
+/* Modal footer styling */
+.modal-footer {
+    background-color: #111827 !important;
+    border-color: rgba(99, 102, 241, 0.2) !important;
+}
+
+/* Close button styling for dark theme */
+.btn-close {
+    filter: brightness(0.8) !important;
+}
+
+.btn-close:hover {
+    filter: brightness(1.2) !important;
+}
+
+/* Button styling in modals */
+.modal .btn {
+    color: #e5e7eb !important;
+}
+
+.modal .btn-primary {
+    background-color: #6366f1 !important;
+    border-color: #6366f1 !important;
+    color: #ffffff !important;
+}
+
+.modal .btn-primary:hover {
+    background-color: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+}
+
+.modal .btn-secondary {
+    background-color: #4b5563 !important;
+    border-color: #4b5563 !important;
+    color: #e5e7eb !important;
+}
+
+.modal .btn-secondary:hover {
+    background-color: #5a6577 !important;
+    border-color: #5a6577 !important;
+}
+
+/* Links in modals */
+.modal a {
+    color: #22d3ee !important;
+}
+
+.modal a:hover {
+    color: #06b6d4 !important;
+}

@@ -1,0 +1,34 @@
+# Development Dependencies
+# Include all base requirements
+-r requirements.txt
+
+# Testing
+pytest>=6.2.5
+pytest-cov>=3.0.0
+pytest-mock>=3.6.1
+
+# Documentation
+Sphinx>=3.5.3
+docutils>=0.18.1
+sphinx-rtd-theme>=1.0.0
+
+# Code Quality
+black>=22.0.0
+flake8>=4.0.0
+isort>=5.10.0
+mypy>=0.960
+
+# Building & Packaging
+wheel>=0.37.1
+toml>=0.10.2
+build>=0.7.0
+twine>=3.4.1
+
+# Jupyter & Interactive
+jupyter>=1.0.0
+jupyterlab>=3.0.0
+ipykernel>=6.16
+ipython>=7.30.0
+
+# Debugging & Profiling
+ipdb>=0.13.0

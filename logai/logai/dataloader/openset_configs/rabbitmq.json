@@ -1,0 +1,15 @@
+{
+  "log_type": "log",
+  "dimensions": {
+    "timestamp": [],
+    "body": ["Content"],
+    "attributes": [],
+    "span_id": []
+  },
+  "infer_datetime": true,
+  "datetime_format": "",
+  "reader_args": {
+    "log_format": "<Content>"
+  },
+  "notes": "Placeholder for RabbitMQ logs; adjust log_format and datetime_format as needed for your broker log style."
+}

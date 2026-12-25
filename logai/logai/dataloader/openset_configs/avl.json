@@ -1,0 +1,15 @@
+{
+  "log_type": "log",
+  "dimensions": {
+    "timestamp": [],
+    "body": ["Content"],
+    "attributes": [],
+    "span_id": []
+  },
+  "infer_datetime": true,
+  "datetime_format": "",
+  "reader_args": {
+    "log_format": "<Content>"
+  },
+  "notes": "Generic AVL telemetry placeholder. Use when mixed Teltonika/Ruptela content is present; preprocessing recommended."
+}
