@@ -163,8 +163,8 @@ More detail: [docs/03-SYSTEM-ARCHITECTURE.md](docs/03-SYSTEM-ARCHITECTURE.md), [
 Requires Python 3.10 to 3.13 (3.11 recommended).
 
 ```bash
-git clone https://github.com/HaliSyed/LogsAnalytics-App_OS.git
-cd LogsAnalytics-App_OS
+git clone https://github.com/HaliSyed/LogsAnalytics.git
+cd LogsAnalytics
 
 python3.11 -m venv .venv311
 source .venv311/bin/activate          # Windows: .venv311\Scripts\activate
